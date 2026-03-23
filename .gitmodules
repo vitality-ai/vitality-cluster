@@ -1,6 +1,0 @@
-[submodule "Vitality-console"]
-	path = Vitality-console
-	url = https://github.com/vitality-ai/Vitality-console.git
-[submodule "warpdrive"]
-	path = warpdrive
-	url = https://github.com/vitality-ai/warpdrive.git
