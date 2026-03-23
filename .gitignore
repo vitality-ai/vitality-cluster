@@ -1,0 +1,13 @@
+# Local overrides
+.env
+*.local.yaml
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db

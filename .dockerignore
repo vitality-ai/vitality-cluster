@@ -1,0 +1,26 @@
+.git
+.gitmodules
+.DS_Store
+
+# JS/TS dependencies and build output
+**/node_modules
+**/dist
+**/build
+**/.next
+
+# Python caches and virtualenvs
+**/__pycache__
+**/.pytest_cache
+**/.venv
+**/venv
+
+# Rust build artifacts
+**/target
+
+# Large local-only trees (not needed for Console images)
+warpdrive/myenv
+
+# Logs and temp files
+**/*.log
+**/tmp
+**/.cache
